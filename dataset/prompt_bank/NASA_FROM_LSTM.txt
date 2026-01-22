@@ -1,0 +1,5 @@
+Li-ion batteries were run through an operational profiles (charge, discharge and impedance) at room temperature.
+But the data of discharge only was recorded for the dataset.
+Discharge was carried out at a constant current (CC) level of 2A until the battery voltage fell to 2.7V, 2.5V, 2.2V and 2.5V for batteries 5 6 7 and 18 respectively.
+The experiments were stopped when the batteries reached end-of-life (EOL) criteria, which was a 30% fade in rated capacity (from 2Ahr to 1.4Ahr).The date is from 2008/4/2 to 2008/5/27.
+This dataset can be used for the prediction of both remaining charge (for a given discharge cycle) and remaining useful life (RUL).

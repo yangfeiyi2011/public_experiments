@@ -1,0 +1,7 @@
+All CX2 cells underwent the same charging profile which was a standard constant current/constant voltage protocol
+with a constant current rate of 0.5°C until the voltage reached 4.2V and
+then 4.2V was sustained until the charging current dropped to below 0.05A.
+Some minor variations were incorporated in this standard charging profile for some of the CX2 cells mentiond below.
+Unless specified, the discharge cut off voltage for these batteries was 2.7V.
+All the CX2 cells were randomly numbered and named accordingly. Name 'CX2_n' was given for the nth numbered CX2 cell.
+The data of CX2_35,CX2_36,CX2_37,CX2_38 was used for the experimental validation of the proposed model.
